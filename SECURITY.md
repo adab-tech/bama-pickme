@@ -9,7 +9,7 @@ GitHub flagged that **API keys were visible in this public repository**. Treat t
    - Restrict or **delete** the exposed **Maps** key (used in `secrets.properties`).
    - Restrict or **delete** the exposed **Firebase Android** key (was in `google-services.json`).
 3. Create **new** keys with:
-   - Application restrictions (Android app + package `com.example.bamapickme`, or HTTP referrers for web).
+   - Application restrictions (Android app + package `tech.adamu.bamapickme`, or HTTP referrers for web).
    - API restrictions (only Maps SDK, Firebase APIs you use).
 4. In [Firebase Console](https://console.firebase.google.com/) → Project settings → Your apps → download a **new** `google-services.json` into `app/` (file is gitignored).
 5. Put the new Maps key in local `secrets.properties` and GitHub secret `GOOGLE_MAPS_API_KEY` (never commit the file).

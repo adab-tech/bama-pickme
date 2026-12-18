@@ -7,10 +7,10 @@ plugins {
 }
 
 android {
-    namespace = "com.example.bamapickme"
+    namespace = "tech.adamu.bamapickme"
     compileSdk = 36
     defaultConfig {
-        applicationId = "com.example.bamapickme"
+        applicationId = "tech.adamu.bamapickme"
         minSdk = 24
         targetSdk = 36
         versionCode = 1
